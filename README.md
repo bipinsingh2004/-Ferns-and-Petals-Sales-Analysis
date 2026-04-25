@@ -1,117 +1,39 @@
-# 🌸 Ferns and Petals Sales Analysis Dashboard
+# 🌸 Ferns & Petals Sales Analysis Dashboard — Power BI
 
-## 📊 Project Overview
-This project focuses on analyzing sales data from **Ferns and Petals (FNP)**, a gifting company that delivers products across various occasions such as Diwali, Raksha Bandhan, Valentine's Day, Birthdays, and Anniversaries.
+## 📌 Project Overview
+An interactive Power BI dashboard analyzing Ferns & Petals 
+(FNP) sales data — tracking revenue by occasion, category, 
+city, and time to uncover key business insights for 
+India's leading gifting platform.
 
-An interactive **Excel dashboard** is created to track performance, identify trends, and generate actionable business insights.
+## 🔢 Key Metrics
+- 📦 Total Orders: 1,000
+- 💰 Total Revenue: ₹35,20,984.00
+- 🚚 Average Delivery Time: 5.53 days
+- 👤 Average Customer Spending: ₹3,520.98
 
----
+## 💡 Key Insights
+- 🎉 **Top Occasion:** Anniversary and Birthday drive 
+  the highest revenue among all occasions
+- 📦 **Top Category:** Colors and Soft Toys are the 
+  best performing product categories
+- 🕐 **Peak Order Time:** Revenue peaks around 
+  morning hours (10-11 AM)
+- 📅 **Best Month:** Revenue shows strong spikes 
+  during festive months
+- 🏙️ **Top Cities:** Bhilai, Bilaspur and Bangalore 
+  lead in order volume among top 10 cities
+- 🎁 **Top 5 Products:** Aut Box and Deserunt Box 
+  are the highest revenue generating products
+- 📈 **Seasonal Trend:** Clear revenue spikes around 
+  Raksha Bandhan, Diwali and Valentine's Day
 
-## 🎯 Problem Statement
-The objective is to analyze the dataset and answer key business questions related to:
-- Sales performance
-- Customer behavior
-- Product demand
-- Delivery efficiency
+## 🛠 Tools Used
+- Power BI Desktop
+- Microsoft Excel
 
----
-
-## 🛠️ Tools & Techniques Used
-- Microsoft Excel  
-- Pivot Tables  
-- Pivot Charts  
-- Slicers (Filters)  
-- Data Cleaning & Transformation  
-
----
-
-## 📌 Dashboard Features
-- 📈 Total Revenue & Total Orders  
-- ⏱️ Average Delivery Time  
-- 💰 Average Customer Spending  
-- 📅 Monthly Revenue Trends  
-- 🎁 Revenue by Occasion  
-- 🏆 Top 5 Products by Revenue  
-- 🌆 Top 10 Cities by Orders  
-- 📊 Category-wise Sales Distribution  
-- ⏰ Hourly Order Trends  
-
----
-
-## 📊 Solutions to Business Questions
-
-### 1️⃣ Total Revenue
-- Calculated using: `=SUM(Revenue)`
-- Shows overall business performance
-
-### 2️⃣ Average Order Value & Delivery Time
-- Order Value: `=AVERAGE(Order Amount)`
-- Delivery Time: `Delivery Date - Order Date`
-
-### 3️⃣ Monthly Sales Performance
-- Pivot Table → Month vs Revenue  
-- Line chart used to show trends  
-
-### 4️⃣ Top Products by Revenue
-- Pivot Table → Product vs Revenue  
-- Sorted in descending order  
-- Top 5 products identified  
-
-### 5️⃣ Customer Spending Analysis
-- Average spending per customer calculated  
-- Helps understand customer value  
-
-### 6️⃣ Sales Performance of Top 5 Products
-- Filter top 5 products  
-- Analyze trends using charts  
-
-### 7️⃣ Top 10 Cities by Orders
-- Pivot Table → City vs Order Count  
-- Sorted to identify top-performing cities  
-
-### 8️⃣ Order Quantity vs Delivery Time
-- Scatter plot used  
-- Helps analyze relationship between quantity and delivery delay  
-
-### 9️⃣ Revenue by Occasion
-- Pivot Table → Occasion vs Revenue  
-- Compared using bar chart  
-
-### 🔟 Product Popularity by Occasion
-- Pivot Table → Occasion vs Product  
-- Identifies demand patterns  
-
----
-
-## 📈 Key Insights
-- 🎯 Sales peak during **Anniversary & Raksha Bandhan**
-- 🏆 Few products contribute to majority of revenue  
-- 🌆 Top cities dominate total orders  
-- 🚚 Faster delivery improves customer satisfaction  
-- 💡 Customer spending patterns help optimize pricing strategy  
-
----
-
-## 📂 Project Files
-- Ferns and Petals Sales Analysis.xlsx  
-
----
-
-## 💡 Business Recommendations
-- Increase marketing during peak occasions  
-- Focus on top-selling products  
-- Improve delivery efficiency  
-- Target high-performing cities  
-
----
-
-## 🚀 Learning Outcome
-- Excel Dashboard Development  
-- Data Analysis & Visualization  
-- Business Insight Generation  
-- Problem-Solving Skills  
-
----
+## 📊 Dashboard Preview
+![Ferns and Petals Sales Dashboard](dashboard.png)
 
 ## 🔗 Connect with Me
 - LinkedIn: (linkedin.com/in/bipin-singh-baghel-740862341)
